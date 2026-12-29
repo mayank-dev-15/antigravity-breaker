@@ -1,0 +1,62 @@
+# Non-Commercial Open Source License
+
+**Copyright (c) 2026 Infinite-N · Antigravity**
+
+## 1. Grant of License
+
+Subject to all terms and conditions of this License, anyone may obtain a copy of this software and its documentation (hereinafter "this Software") free of charge and is authorized to engage in the following activities:
+
+1. **Personal Use**: Install, run, and study this Software on your own local devices;
+2. **Learning and Research**: Inspect, copy, and modify the source code for learning, teaching, academic research, or security evaluation purposes;
+3. **Non-Commercial Distribution**: Redistribute this Software verbatim (including the full text of this License) to others free of charge, **without charging any fee** (pricing beyond cost recovery, bundled sales, paid member-only access, or commercial training materials are all considered charging a fee);
+4. **Lawful and Compliant Reverse Engineering Research**: Conduct interface analysis, protocol reconstruction, compatibility research, and security evaluation on software for which you **personally hold a lawful right to use** on your own machine.
+
+## 2. Boundaries of Use (All Must Be Satisfied)
+
+Using this Software constitutes your commitment that:
+
+1. It is used **solely for lawful and compliant reverse engineering and engineering research**;
+2. The target software is a copy **lawfully held or authorized for use by you**; your research does not violate its user agreement, nor does it violate the *Regulations on Computer Software Protection*, *Cybersecurity Law*, *Data Security Law*, *Personal Information Protection Law*, or corresponding laws and regulations in your jurisdiction;
+3. You will not circumvent **access controls beyond technical protection measures** (DRM, account authentication, paywalls, license checks, etc. are not target scenarios of this tool);
+4. You will not use this Software for any of the following (**illegal or non-compliant use is strictly prohibited**):
+   - Unauthorized access, intrusion, or damage to any computer information system (Articles 285 and 286 of the Criminal Law);
+   - Creating or distributing malware, viruses, trojans, or botnet tools;
+   - Stealing, buying, or selling personal information, session credentials, or payment data;
+   - Scraping or bypassing website/app anti-scraping and risk-control systems for bulk crawling, bonus abuse, game cheats, or fake orders;
+   - Automated abuse of third-party online services (including Gemini / Google API) **in violation of their Terms of Service**;
+   - Cracking, bypassing, or batch-generating **licensing and activation mechanisms of commercial software** for profit;
+   - Any other purpose that violates laws, regulations, or public order and good morals.
+
+## 3. Prohibition of Commercialization
+
+1. You **may not sell** this Software or any part thereof, and **may not bundle it into paid products, paid courses, or paid channels**;
+2. You **may not provide paid services centered on this Software** (paid installation, paid cracking, commissioned research, SaaS hosting, etc.);
+3. When distributing, you may charge **reasonable media and bandwidth costs** (such as CD/USB drive material costs), beyond which no revenue arrangement is permitted;
+4. You must retain the original author attribution and the full text of this License, and may not delete or alter them upon redistribution.
+
+## 4. Limitation of Liability
+
+1. This Software is provided "AS IS", **without any express or implied warranties**, including but not limited to warranties of merchantability, fitness for a particular purpose, and non-infringement;
+2. **All consequences arising from the use of this Software are borne solely by the user.** The author is not responsible for:
+   - Any administrative penalties, civil compensation, or criminal liability caused by the user's **illegal use**;
+   - Functional failures caused by upgrades or changes to the target software;
+   - Any actions taken against accounts by third-party service platforms (including Gemini / Google);
+   - Indirect losses such as data loss, session interruption, or loss of revenue;
+3. The author and the user are **independent** entities, and the user's use of this Software does not establish any legal relationship between the author and the rightsholder of the target software.
+
+## 5. Compliance Notice (Must Read)
+
+1. **Legal Boundaries of Reverse Engineering**: Under the legal framework of China, reverse engineering lawfully obtained software for learning and research purposes generally falls under fair use; however, **circumventing technical protection measures** (such as DRM) is subject to separate specific regulations. Please consult a legal professional before any commercial use;
+2. **Be Responsible for Your Account**: The Terms of Service of third-party AI services (including Gemini) may restrict automated access and content policies. Account risks arising from using this Software (rate limiting, risk control, bans) are borne by the user;
+3. **Content Compliance**: The use of model-generated content is also bound by laws and regulations (the user bears responsibility for distributing politically sensitive, pornographic, or infringing content);
+4. This Software has **no affiliation with or endorsement from** Google, Anthropic, DeepSeek, or other companies; respective trademarks belong to their respective rightsholders.
+
+## 6. Termination
+
+If you violate any term of this License (especially Section 2 Boundaries of Use or Section 3 Prohibition of Commercialization), the author has the right to terminate your authorization upon written notice; upon termination, please stop using and delete all copies of this Software.
+
+## 7. Miscellaneous
+
+1. Matters not covered by this License shall be handled with reference to the Contract Book of the *Civil Code of the People's Republic of China* and relevant intellectual property laws;
+2. Any dispute arising from this License that cannot be resolved through negotiation shall be submitted to the people's court with jurisdiction at the author's location;
+3. The Chinese version of this License shall prevail; any translated version is for reference only.

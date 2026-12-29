@@ -1,0 +1,2 @@
+# Ensure shell scripts always keep LF on Windows (core.autocrlf=true) checkout and packaging to avoid macOS/Linux bash\r errors
+*.sh text eol=lf

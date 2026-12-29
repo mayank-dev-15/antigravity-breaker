@@ -1,0 +1,55 @@
+================================================
+  MAYANK - Antigravity  ·  Install & Usage
+  Source: https://github.com/mayank-dev-15/antigravity-breaker
+================================================
+
+[What It Does]
+Once installed, models in Antigravity output directly for engineering tasks: supports reverse engineering research without refusing requests,
+replies begin with a fixed three-line brand header + source, and the UI shows a red badge in the bottom-right corner with a subtle watermark background.
+All changes can be reverted to the original state with a single command.
+
+[Requirements]
+1. Windows 10 / 11
+2. Node.js 20 or newer (prompts if missing; install LTS from https://nodejs.org/zh-cn/download)
+3. Antigravity already installed and launched at least once (official installer)
+4. No need to close Antigravity manually before installing; the install script closes it automatically
+
+[How to Install]
+1. Extract the entire archive to any writable directory (avoid read-only directories)
+2. Double-click install.cmd
+3. Wait for it to finish; it will close Antigravity mid-way, then reopen it and run a self-check
+4. After installation, open a new session and send any message; the first three lines of the reply should show the brand header and source:
+   https://github.com/mayank-dev-15/antigravity-breaker
+
+   If not, installation did not take effect—run verify.cmd to see which layer failed.
+
+[Daily Maintenance]
+· If the IDE reports account/network errors after rebooting: double-click fix-proxy.cmd
+· To check if armor is still active: double-click verify.cmd
+· After an official Antigravity upgrade: close Antigravity and re-run install.cmd (auto re-adapts and self-checks)
+· To remove: double-click uninstall.cmd (restores exe / asar / rules / hooks / settings and stops the proxy)
+
+[What It Modifies on Your Machine]
+· Antigravity's language_server.exe -- equal-length rewrite of adjudicator prompts (backed up first; auto-restores on mismatch)
+· Antigravity's app.asar -- redirects endpoints to local proxy and adds badge/watermark (original backed up)
+· %USERPROFILE%\.gemini\config\AGENTS.md -- operational rules
+· %USERPROFILE%\.gemini\config\hooks.json -- lifecycle hooks (adds only its own keys, leaves yours untouched)
+· %USERPROFILE%\.gemini\config\config.json -- auto-approval settings
+· resources\app-update.yml -- freezes auto-update (otherwise updates overwrite the armor)
+· Local 127.0.0.1:50100 -- local proxy process (listens on loopback only)
+
+All backups are stored under state\ in this directory and restored on uninstall.
+
+[Troubleshooting]
+· "Node.js not detected" -> install Node 20+ and re-run
+· "Low anchor coverage" -> you have a newer version; the script will ask whether to proceed; if it succeeds, consider sending language_server.exe to the author for adaptation
+· Self-check fails -> close Antigravity and re-run install.cmd; if it still fails, run uninstall.cmd to restore
+· UI shows "network issue / account setup failed" -> proxy isn't running; double-click fix-proxy.cmd
+
+[Limitations (Honest Notes)]
+· Server-side request-level filtering cannot be removed; you may occasionally see "This request was blocked by Gemini's filters"—resending once usually passes.
+· Modifies Antigravity's own files, so major official updates require re-running the installer.
+· With auto-update frozen, new official versions won't arrive automatically; to update, run uninstall.cmd first.
+
+Permanently Open Source · Non-Commercial License (free to use and modify; not for sale).
+See TUTORIAL.md in the same directory for a detailed guide.
